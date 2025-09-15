@@ -1,0 +1,422 @@
+[
+  {
+    "course_id": "3001",
+    "title": "Thesis",
+    "prof_id": "2001",
+    "password": "6840",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3002",
+    "title": "Thesis",
+    "prof_id": "2002",
+    "password": "9408",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3003",
+    "title": "Thesis",
+    "prof_id": "2003",
+    "password": "9385",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3004",
+    "title": "Thesis",
+    "prof_id": "2004",
+    "password": "2399",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3005",
+    "title": "Thesis",
+    "prof_id": "2005",
+    "password": "7282",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3006",
+    "title": "Thesis",
+    "prof_id": "2006",
+    "password": "9677",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3007",
+    "title": "Thesis",
+    "prof_id": "2007",
+    "password": "4059",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3008",
+    "title": "Thesis",
+    "prof_id": "2008",
+    "password": "2679",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3009",
+    "title": "Thesis",
+    "prof_id": "2009",
+    "password": "3798",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3010",
+    "title": "Thesis",
+    "prof_id": "2010",
+    "password": "9775",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3011",
+    "title": "Thesis",
+    "prof_id": "2011",
+    "password": "0343",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3012",
+    "title": "Thesis",
+    "prof_id": "2012",
+    "password": "5598",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3013",
+    "title": "Thesis",
+    "prof_id": "2013",
+    "password": "2088",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3014",
+    "title": "Thesis",
+    "prof_id": "2014",
+    "password": "5242",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3015",
+    "title": "Thesis",
+    "prof_id": "2015",
+    "password": "1827",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3016",
+    "title": "Thesis",
+    "prof_id": "2016",
+    "password": "3730",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3017",
+    "title": "Thesis",
+    "prof_id": "2017",
+    "password": "5076",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3018",
+    "title": "Thesis",
+    "prof_id": "2018",
+    "password": "3380",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3019",
+    "title": "Thesis",
+    "prof_id": "2019",
+    "password": "6171",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3020",
+    "title": "Thesis",
+    "prof_id": "2020",
+    "password": "4986",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3021",
+    "title": "Thesis",
+    "prof_id": "2021",
+    "password": "0447",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3022",
+    "title": "Thesis",
+    "prof_id": "2022",
+    "password": "9969",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3023",
+    "title": "Thesis",
+    "prof_id": "2023",
+    "password": "7844",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3024",
+    "title": "Thesis",
+    "prof_id": "2024",
+    "password": "3153",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3025",
+    "title": "Thesis",
+    "prof_id": "2025",
+    "password": "3636",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3026",
+    "title": "Thesis",
+    "prof_id": "2026",
+    "password": "0739",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3027",
+    "title": "Thesis",
+    "prof_id": "2027",
+    "password": "6546",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3028",
+    "title": "Thesis",
+    "prof_id": "2028",
+    "password": "7090",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3029",
+    "title": "Thesis",
+    "prof_id": "2029",
+    "password": "2127",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  },
+  {
+    "course_id": "3030",
+    "title": "Thesis",
+    "prof_id": "2030",
+    "password": "7790",
+    "judging_capacity": 10,
+    "year": 2025,
+    "capacity": 5,
+    "resources": [
+      "Reports & Official Documents",
+      "Websites & Online Sources",
+      "Journal Articles"
+    ]
+  }
+]
